@@ -1,0 +1,10 @@
+This is a test document with multiple paragraphs.
+
+It contains various formatting and special characters:
+- Unicode: é, ñ, 中文
+- Special characters: © TM ®
+- Multiple spaces and
+
+excessive newlines
+
+This should all be cleaned and normalized properly.
